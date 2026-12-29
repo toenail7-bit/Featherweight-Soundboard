@@ -1,7 +1,7 @@
 # Featherweight-Soundboard
 Featherweight-Soundboard is a soundboard designed to be very resource efficient and user friendly with the most simple UI you could imagine.
 
-<img width="575" height="508" alt="image" src="https://github.com/user-attachments/assets/df695358-4444-4c05-a3b5-d512f8a03d52" />
+<img width="572" height="506" alt="image" src="https://github.com/user-attachments/assets/2100d8d1-3267-4171-b7ef-a2729b2641c6" />
 
 
 **REQUIREMENTS**
