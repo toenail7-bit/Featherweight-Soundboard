@@ -3,7 +3,7 @@ Featherweight-Soundboard is a soundboard designed to be very resource efficient 
 
 Ensure your input device is set to your system default, as when the app is open it switches the default device to VB cable, then back to normal when the app is closed. If you're having problems that's most likely the cause.
 
-<img width="572" height="506" alt="image" src="https://github.com/user-attachments/assets/2100d8d1-3267-4171-b7ef-a2729b2641c6" />
+<img width="574" height="666" alt="image" src="https://github.com/user-attachments/assets/36a9b18c-b508-46c2-8d53-62dc57fb57a7" />
 
 <img width="576" height="666" alt="image" src="https://github.com/user-attachments/assets/eace5e46-d900-4d66-99e8-2be8a2da8994" />
 
