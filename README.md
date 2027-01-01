@@ -5,6 +5,9 @@ Ensure your input device is set to your system default, as when the app is open 
 
 <img width="572" height="506" alt="image" src="https://github.com/user-attachments/assets/2100d8d1-3267-4171-b7ef-a2729b2641c6" />
 
+<img width="576" height="666" alt="image" src="https://github.com/user-attachments/assets/eace5e46-d900-4d66-99e8-2be8a2da8994" />
+
+
 **SETUP**
 Download the setup from above, and run, the app will automatically install itself and when run in the future it will automatically check for updates and install them. Make sure you have an internet connection while running the setup. The setup will automatically download its dependencies if they can't already be found on your computer, and the most up to date version of the app. The setup can be deleted after use.
 <img width="495" height="384" alt="image" src="https://github.com/user-attachments/assets/9b276abd-4642-4851-8e45-05a8aaa9e785" />
